@@ -1,0 +1,16 @@
+# Core data handling
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.3
+
+# Clustering evaluation and visualization
+scikit-learn==1.7.0
+kmedoids==0.5.5
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# World Bank API access
+requests==2.32.4
+
+# Jupyter notebooks in Visual Studio Code
+ipykernel==6.29.5
