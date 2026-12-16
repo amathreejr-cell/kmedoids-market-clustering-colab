@@ -1,0 +1,161 @@
+analysis_row,country_code,country_name,iso2_code,iso3_code,region,income_level,lending_type
+1,AGO,Angola,AO,AGO,Sub-Saharan Africa ,Lower middle income,IBRD
+2,ALB,Albania,AL,ALB,Europe & Central Asia,Upper middle income,IBRD
+3,ARE,United Arab Emirates,AE,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+4,ARG,Argentina,AR,ARG,Latin America & Caribbean ,Upper middle income,IBRD
+5,ARM,Armenia,AM,ARM,Europe & Central Asia,Upper middle income,IBRD
+6,ATG,Antigua and Barbuda,AG,ATG,Latin America & Caribbean ,High income,IBRD
+7,AUS,Australia,AU,AUS,East Asia & Pacific,High income,Not classified
+8,AUT,Austria,AT,AUT,Europe & Central Asia,High income,Not classified
+9,AZE,Azerbaijan,AZ,AZE,Europe & Central Asia,Upper middle income,IBRD
+10,BDI,Burundi,BI,BDI,Sub-Saharan Africa ,Low income,IDA
+11,BEL,Belgium,BE,BEL,Europe & Central Asia,High income,Not classified
+12,BEN,Benin,BJ,BEN,Sub-Saharan Africa ,Lower middle income,IDA
+13,BFA,Burkina Faso,BF,BFA,Sub-Saharan Africa ,Low income,IDA
+14,BGD,Bangladesh,BD,BGD,South Asia,Lower middle income,IDA
+15,BGR,Bulgaria,BG,BGR,Europe & Central Asia,High income,IBRD
+16,BHR,Bahrain,BH,BHR,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+17,BHS,"Bahamas, The",BS,BHS,Latin America & Caribbean ,High income,Not classified
+18,BIH,Bosnia and Herzegovina,BA,BIH,Europe & Central Asia,Upper middle income,IBRD
+19,BLR,Belarus,BY,BLR,Europe & Central Asia,Upper middle income,IBRD
+20,BLZ,Belize,BZ,BLZ,Latin America & Caribbean ,Upper middle income,Blend
+21,BOL,Bolivia,BO,BOL,Latin America & Caribbean ,Lower middle income,IBRD
+22,BRA,Brazil,BR,BRA,Latin America & Caribbean ,Upper middle income,IBRD
+23,BRN,Brunei Darussalam,BN,BRN,East Asia & Pacific,High income,Not classified
+24,BTN,Bhutan,BT,BTN,South Asia,Lower middle income,IDA
+25,CAN,Canada,CA,CAN,North America,High income,Not classified
+26,CHE,Switzerland,CH,CHE,Europe & Central Asia,High income,Not classified
+27,CHL,Chile,CL,CHL,Latin America & Caribbean ,High income,IBRD
+28,CHN,China,CN,CHN,East Asia & Pacific,Upper middle income,IBRD
+29,CIV,Cote d'Ivoire,CI,CIV,Sub-Saharan Africa ,Lower middle income,Blend
+30,CMR,Cameroon,CM,CMR,Sub-Saharan Africa ,Lower middle income,Blend
+31,COG,"Congo, Rep.",CG,COG,Sub-Saharan Africa ,Lower middle income,Blend
+32,COL,Colombia,CO,COL,Latin America & Caribbean ,Upper middle income,IBRD
+33,COM,Comoros,KM,COM,Sub-Saharan Africa ,Lower middle income,IDA
+34,CPV,Cabo Verde,CV,CPV,Sub-Saharan Africa ,Upper middle income,Blend
+35,CRI,Costa Rica,CR,CRI,Latin America & Caribbean ,High income,IBRD
+36,CYP,Cyprus,CY,CYP,Europe & Central Asia,High income,Not classified
+37,CZE,Czechia,CZ,CZE,Europe & Central Asia,High income,Not classified
+38,DEU,Germany,DE,DEU,Europe & Central Asia,High income,Not classified
+39,DJI,Djibouti,DJ,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IDA
+40,DMA,Dominica,DM,DMA,Latin America & Caribbean ,Upper middle income,Blend
+41,DNK,Denmark,DK,DNK,Europe & Central Asia,High income,Not classified
+42,DOM,Dominican Republic,DO,DOM,Latin America & Caribbean ,Upper middle income,IBRD
+43,DZA,Algeria,DZ,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD
+44,ECU,Ecuador,EC,ECU,Latin America & Caribbean ,Upper middle income,IBRD
+45,EGY,"Egypt, Arab Rep.",EG,EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD
+46,ESP,Spain,ES,ESP,Europe & Central Asia,High income,Not classified
+47,EST,Estonia,EE,EST,Europe & Central Asia,High income,Not classified
+48,ETH,Ethiopia,ET,ETH,Sub-Saharan Africa ,Low income,IDA
+49,FIN,Finland,FI,FIN,Europe & Central Asia,High income,Not classified
+50,FJI,Fiji,FJ,FJI,East Asia & Pacific,Upper middle income,Blend
+51,FRA,France,FR,FRA,Europe & Central Asia,High income,Not classified
+52,GAB,Gabon,GA,GAB,Sub-Saharan Africa ,Upper middle income,IBRD
+53,GBR,United Kingdom,GB,GBR,Europe & Central Asia,High income,Not classified
+54,GEO,Georgia,GE,GEO,Europe & Central Asia,Upper middle income,IBRD
+55,GHA,Ghana,GH,GHA,Sub-Saharan Africa ,Lower middle income,IDA
+56,GIN,Guinea,GN,GIN,Sub-Saharan Africa ,Lower middle income,IDA
+57,GMB,"Gambia, The",GM,GMB,Sub-Saharan Africa ,Low income,IDA
+58,GNB,Guinea-Bissau,GW,GNB,Sub-Saharan Africa ,Low income,IDA
+59,GNQ,Equatorial Guinea,GQ,GNQ,Sub-Saharan Africa ,Upper middle income,IBRD
+60,GRC,Greece,GR,GRC,Europe & Central Asia,High income,Not classified
+61,GRD,Grenada,GD,GRD,Latin America & Caribbean ,Upper middle income,Blend
+62,GTM,Guatemala,GT,GTM,Latin America & Caribbean ,Upper middle income,IBRD
+63,GUY,Guyana,GY,GUY,Latin America & Caribbean ,High income,IDA
+64,HKG,"Hong Kong SAR, China",HK,HKG,East Asia & Pacific,High income,Not classified
+65,HND,Honduras,HN,HND,Latin America & Caribbean ,Lower middle income,IDA
+66,HRV,Croatia,HR,HRV,Europe & Central Asia,High income,IBRD
+67,HTI,Haiti,HT,HTI,Latin America & Caribbean ,Lower middle income,IDA
+68,HUN,Hungary,HU,HUN,Europe & Central Asia,High income,Not classified
+69,IDN,Indonesia,ID,IDN,East Asia & Pacific,Upper middle income,IBRD
+70,IND,India,IN,IND,South Asia,Lower middle income,IBRD
+71,IRL,Ireland,IE,IRL,Europe & Central Asia,High income,Not classified
+72,IRN,"Iran, Islamic Rep.",IR,IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD
+73,IRQ,Iraq,IQ,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD
+74,ISL,Iceland,IS,ISL,Europe & Central Asia,High income,Not classified
+75,ISR,Israel,IL,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+76,ITA,Italy,IT,ITA,Europe & Central Asia,High income,Not classified
+77,JAM,Jamaica,JM,JAM,Latin America & Caribbean ,Upper middle income,IBRD
+78,JOR,Jordan,JO,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD
+79,JPN,Japan,JP,JPN,East Asia & Pacific,High income,Not classified
+80,KAZ,Kazakhstan,KZ,KAZ,Europe & Central Asia,Upper middle income,IBRD
+81,KEN,Kenya,KE,KEN,Sub-Saharan Africa ,Lower middle income,Blend
+82,KGZ,Kyrgyz Republic,KG,KGZ,Europe & Central Asia,Lower middle income,IDA
+83,KHM,Cambodia,KH,KHM,East Asia & Pacific,Lower middle income,IDA
+84,KIR,Kiribati,KI,KIR,East Asia & Pacific,Lower middle income,IDA
+85,KOR,"Korea, Rep.",KR,KOR,East Asia & Pacific,High income,Not classified
+86,KWT,Kuwait,KW,KWT,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+87,LAO,Lao PDR,LA,LAO,East Asia & Pacific,Lower middle income,IDA
+88,LBN,Lebanon,LB,LBN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD
+89,LBR,Liberia,LR,LBR,Sub-Saharan Africa ,Low income,IDA
+90,LCA,St. Lucia,LC,LCA,Latin America & Caribbean ,Upper middle income,Blend
+91,LKA,Sri Lanka,LK,LKA,South Asia,Upper middle income,IDA
+92,LSO,Lesotho,LS,LSO,Sub-Saharan Africa ,Lower middle income,IDA
+93,LTU,Lithuania,LT,LTU,Europe & Central Asia,High income,Not classified
+94,LUX,Luxembourg,LU,LUX,Europe & Central Asia,High income,Not classified
+95,LVA,Latvia,LV,LVA,Europe & Central Asia,High income,Not classified
+96,MAC,"Macao SAR, China",MO,MAC,East Asia & Pacific,High income,Not classified
+97,MAR,Morocco,MA,MAR,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD
+98,MDA,Moldova,MD,MDA,Europe & Central Asia,Upper middle income,IBRD
+99,MDG,Madagascar,MG,MDG,Sub-Saharan Africa ,Low income,IDA
+100,MDV,Maldives,MV,MDV,South Asia,Upper middle income,IDA
+101,MEX,Mexico,MX,MEX,Latin America & Caribbean ,Upper middle income,IBRD
+102,MKD,North Macedonia,MK,MKD,Europe & Central Asia,Upper middle income,IBRD
+103,MLI,Mali,ML,MLI,Sub-Saharan Africa ,Low income,IDA
+104,MLT,Malta,MT,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+105,MNE,Montenegro,ME,MNE,Europe & Central Asia,Upper middle income,IBRD
+106,MNG,Mongolia,MN,MNG,East Asia & Pacific,Upper middle income,IBRD
+107,MOZ,Mozambique,MZ,MOZ,Sub-Saharan Africa ,Low income,IDA
+108,MRT,Mauritania,MR,MRT,Sub-Saharan Africa ,Lower middle income,IDA
+109,MUS,Mauritius,MU,MUS,Sub-Saharan Africa ,Upper middle income,IBRD
+110,MWI,Malawi,MW,MWI,Sub-Saharan Africa ,Low income,IDA
+111,MYS,Malaysia,MY,MYS,East Asia & Pacific,Upper middle income,IBRD
+112,NAM,Namibia,,NAM,Sub-Saharan Africa ,Lower middle income,IBRD
+113,NER,Niger,NE,NER,Sub-Saharan Africa ,Low income,IDA
+114,NGA,Nigeria,NG,NGA,Sub-Saharan Africa ,Lower middle income,Blend
+115,NIC,Nicaragua,NI,NIC,Latin America & Caribbean ,Lower middle income,IDA
+116,NLD,Netherlands,NL,NLD,Europe & Central Asia,High income,Not classified
+117,NOR,Norway,NO,NOR,Europe & Central Asia,High income,Not classified
+118,NPL,Nepal,NP,NPL,South Asia,Lower middle income,IDA
+119,NZL,New Zealand,NZ,NZL,East Asia & Pacific,High income,Not classified
+120,OMN,Oman,OM,OMN,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+121,PAN,Panama,PA,PAN,Latin America & Caribbean ,High income,IBRD
+122,PER,Peru,PE,PER,Latin America & Caribbean ,Upper middle income,IBRD
+123,PHL,Philippines,PH,PHL,East Asia & Pacific,Upper middle income,IBRD
+124,PNG,Papua New Guinea,PG,PNG,East Asia & Pacific,Lower middle income,Blend
+125,POL,Poland,PL,POL,Europe & Central Asia,High income,IBRD
+126,PRT,Portugal,PT,PRT,Europe & Central Asia,High income,Not classified
+127,PRY,Paraguay,PY,PRY,Latin America & Caribbean ,Upper middle income,IBRD
+128,QAT,Qatar,QA,QAT,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+129,ROU,Romania,RO,ROU,Europe & Central Asia,High income,IBRD
+130,RUS,Russian Federation,RU,RUS,Europe & Central Asia,High income,IBRD
+131,RWA,Rwanda,RW,RWA,Sub-Saharan Africa ,Low income,IDA
+132,SAU,Saudi Arabia,SA,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified
+133,SEN,Senegal,SN,SEN,Sub-Saharan Africa ,Lower middle income,IDA
+134,SGP,Singapore,SG,SGP,East Asia & Pacific,High income,Not classified
+135,SLB,Solomon Islands,SB,SLB,East Asia & Pacific,Lower middle income,IDA
+136,SLE,Sierra Leone,SL,SLE,Sub-Saharan Africa ,Low income,IDA
+137,SLV,El Salvador,SV,SLV,Latin America & Caribbean ,Upper middle income,IBRD
+138,SRB,Serbia,RS,SRB,Europe & Central Asia,Upper middle income,IBRD
+139,STP,Sao Tome and Principe,ST,STP,Sub-Saharan Africa ,Lower middle income,IDA
+140,SVK,Slovak Republic,SK,SVK,Europe & Central Asia,High income,Not classified
+141,SVN,Slovenia,SI,SVN,Europe & Central Asia,High income,Not classified
+142,SWE,Sweden,SE,SWE,Europe & Central Asia,High income,Not classified
+143,SYC,Seychelles,SC,SYC,Sub-Saharan Africa ,High income,IBRD
+144,TCD,Chad,TD,TCD,Sub-Saharan Africa ,Low income,IDA
+145,TGO,Togo,TG,TGO,Sub-Saharan Africa ,Lower middle income,IDA
+146,THA,Thailand,TH,THA,East Asia & Pacific,Upper middle income,IBRD
+147,TJK,Tajikistan,TJ,TJK,Europe & Central Asia,Lower middle income,IDA
+148,TON,Tonga,TO,TON,East Asia & Pacific,Upper middle income,IDA
+149,TTO,Trinidad and Tobago,TT,TTO,Latin America & Caribbean ,High income,IBRD
+150,TUR,Turkiye,TR,TUR,Europe & Central Asia,Upper middle income,IBRD
+151,TZA,Tanzania,TZ,TZA,Sub-Saharan Africa ,Lower middle income,IDA
+152,UGA,Uganda,UG,UGA,Sub-Saharan Africa ,Low income,IDA
+153,UKR,Ukraine,UA,UKR,Europe & Central Asia,Upper middle income,IBRD
+154,URY,Uruguay,UY,URY,Latin America & Caribbean ,High income,IBRD
+155,USA,United States,US,USA,North America,High income,Not classified
+156,UZB,Uzbekistan,UZ,UZB,Europe & Central Asia,Lower middle income,Blend
+157,VCT,St. Vincent and the Grenadines,VC,VCT,Latin America & Caribbean ,Upper middle income,Blend
+158,VNM,Viet Nam,VN,VNM,East Asia & Pacific,Upper middle income,IBRD
+159,ZAF,South Africa,ZA,ZAF,Sub-Saharan Africa ,Upper middle income,IBRD
+160,ZMB,Zambia,ZM,ZMB,Sub-Saharan Africa ,Lower middle income,IDA
